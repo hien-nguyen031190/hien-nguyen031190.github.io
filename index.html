@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phòng Y tế K02</title>
+<meta name="description" content="Kiến thức y tế thiết thực cho cán bộ, chiến sĩ và các bạn trẻ do Phòng Y tế K02 biên soạn.">
+<meta property="og:title" content="Phòng Y tế K02">
+<meta property="og:description" content="Biết sớm, xử trí đúng, giữ vững sức khỏe.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f7f9;--surface:#ffffff;--ink:#12263a;--muted:#55677a;--line:#d5dde5;
+  --red:#c8322b;--teal:#1f7a6d;--hero:#12263a;--hero-ink:#ffffff;--hero-muted:#b9c7d6;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0e1822;--surface:#16232f;--ink:#e8eef4;--muted:#9fb0c1;--line:#2a3b4b;--red:#ee6a63;--teal:#4fb5a5;--hero:#0a121a;}
+}
+:root[data-theme="dark"]{--bg:#0e1822;--surface:#16232f;--ink:#e8eef4;--muted:#9fb0c1;--line:#2a3b4b;--red:#ee6a63;--teal:#4fb5a5;--hero:#0a121a;}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header.top{background:var(--hero);color:var(--hero-ink)}
+.bar{display:flex;align-items:center;gap:12px;padding:14px 0}
+.bar a{text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px}
+.cross{width:26px;height:26px;flex:none}
+.hero{padding:36px 0 44px}
+.hero h1{font-size:clamp(30px,6vw,48px);line-height:1.15;font-weight:800;margin:0 0 14px;max-width:16em}
+.hero p{margin:0;color:var(--hero-muted);max-width:34em}
+.pulse{display:block;width:100%;height:46px;margin-top:28px;color:var(--red)}
+main{padding:32px 0 56px;min-height:50vh}
+h2{font-size:22px;margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 20px}
+.topics{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.topics a{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:18px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+.topics a:hover strong{color:var(--red)}
+.topics strong{font-size:19px}
+.topics span{color:var(--muted);font-size:15px;text-align:right}
+.crumb{font-size:15px;margin-bottom:18px;display:inline-block;color:var(--muted)}
+article h1{font-size:clamp(26px,5vw,36px);line-height:1.2;margin:0 0 10px}
+article .sum{font-size:19px;color:var(--muted);margin:0 0 26px}
+.sec{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:6px;padding:16px 20px;margin:0 0 16px}
+.sec.warn{border-left-color:var(--red)}
+.sec h3{margin:0 0 8px;font-size:18px}
+.sec ul{margin:0;padding-left:20px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:6px;margin:4px 10px 4px 0}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.todo{color:var(--muted);font-style:italic}
+.ico{--tile:#e3eeec;width:52px;height:52px;flex:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ico{--tile:#1d3532}}
+:root[data-theme="dark"] .ico{--tile:#1d3532}
+.ico .bg{fill:var(--tile)}.ico .t{fill:var(--teal)}.ico .r{fill:var(--red)}
+.ico .k{fill:none;stroke:var(--ink);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.ico .w{fill:none;stroke:#fff;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.ico .x{fill:none;stroke:var(--red);stroke-width:5;stroke-linecap:round}
+.topics a{align-items:center;justify-content:flex-start;gap:16px}
+.topics .tx{flex:1;display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap}
+.banner .ico{width:84px;height:84px;margin-bottom:14px}
+.topics .tx span{text-align:left}
+footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:15px}
+.note{font-size:14px;color:var(--muted);margin-top:22px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <a href="#" aria-label="Trang chủ Phòng Y tế K02">
+        <svg class="cross" viewBox="0 0 24 24" aria-hidden="true"><path fill="#c8322b" d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg>
+        Phòng Y tế K02
+      </a>
+    </div>
+    <div class="hero" id="hero">
+      <h1>Biết sớm, xử trí đúng, giữ vững sức khỏe</h1>
+      <p>Kiến thức y tế thiết thực cho cán bộ, chiến sĩ và các bạn trẻ, do đội ngũ bác sĩ Phòng Y tế K02 biên soạn và duyệt.</p>
+      <svg class="pulse" viewBox="0 0 600 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24h210l14-18 18 36 16-30 10 12h332" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+    </div>
+  </div>
+</header>
+
+<main><div class="wrap" id="app"></div></main>
+
+<footer><div class="wrap">
+  <strong>Phòng Y tế K02</strong><br>
+  Thông tin trên trang mang tính tham khảo và giáo dục sức khỏe, không thay thế khám và điều trị trực tiếp. Khi có dấu hiệu nguy hiểm, hãy đến cơ sở y tế gần nhất hoặc gọi 115.<br>
+  Liên hệ: Bệnh xá, Phòng Y tế, Bộ Tư lệnh CSCĐ, số 28 Mai Anh Tuấn, TP Hà Nội.<br>Điện thoại: <a href="tel:0936125634">0936125634</a>
+</div></footer>
+
+<script>
+/* ===== NƠI THÊM NỘI DUNG =====
+   Mỗi chủ đề là một khối bên dưới. Chỉ cần sửa chữ trong dấu nháy "..." .
+   video: dán đường dẫn YouTube (để "" nếu chưa có). poster: dán đường dẫn file PDF áp phích (để "" nếu chưa có). */
+var TOPICS = {
+  "hoi-sinh-tim-phoi": {
+    title: "Hồi sinh tim phổi (CPR)",
+    short: "Cấp cứu ngừng tim, các bước làm ngay",
+    draft: true,
+    summary: "Khi một người ngừng tim, ép tim sớm và đúng cách trong lúc chờ cấp cứu giúp duy trì máu lên não và tim. Ai cũng có thể học và làm được.",
+    sections: [
+      {h: "Nhận biết", warn: false, items: ["Người bất tỉnh, không đáp ứng khi lay vai và gọi to, không thở hoặc thở không bình thường: nghĩ ngay đến ngừng tim."]},
+      {h: "Cần làm ngay", warn: false, items: [
+        "Gọi 115 hoặc nhờ người xung quanh gọi, đồng thời nhờ người mang máy sốc tim tự động (AED) đến nếu có.",
+        "Đặt nạn nhân nằm ngửa trên nền cứng, phẳng. Đặt tay ở nửa dưới xương ức.",
+        "Ép mạnh và nhanh: 100 đến 120 lần mỗi phút, lún sâu 5 đến 6 cm ở người lớn, để lồng ngực nảy lên hết sau mỗi lần ép.",
+        "Có AED thì bật máy và làm theo hướng dẫn bằng giọng nói. Tiếp tục cho đến khi xe cấp cứu đến."
+      ]},
+      {h: "Lưu ý quan trọng", warn: true, items: ["Kỹ thuật cho trẻ em và việc thổi ngạt khác người lớn, cần được tập huấn trực tiếp trên mô hình.", "[Hội đồng đối chiếu với hướng dẫn hồi sinh tim phổi hiện hành của Bộ Y tế trước khi đăng]"]}
+    ],
+    sources: [
+      {t: "MSD Manuals bản tiếng Việt: Hồi sinh tim phổi (CPR) ở người lớn", u: "https://www.msdmanuals.com/vi/professional/y-học-chăm-sóc-trọng-tâm/ngừng-tim-và-cấp-cứu-ngừng-tuần-hoàn/hồi-sinh-tim-phổi-cpr-ở-người-lớn"},
+      {t: "Bác sĩ hướng dẫn: Hồi sinh tim phổi đúng cách (VnExpress)", u: "https://vnexpress.net/hoi-sinh-tim-phoi-dung-cach-4731433.html"},
+      {t: "Hướng dẫn xử trí ngưng tim, ngưng thở ngoài bệnh viện (Tuổi Trẻ)", u: "https://tuoitre.vn/huong-dan-xu-tri-ngung-tim-ngung-tho-ngoai-benh-vien-20170908160139656.htm"}
+    ],
+    video: "", poster: ""
+  },
+  "tang-huyet-ap": {
+    title: "Tăng huyết áp",
+    short: "Nhận biết, đo đúng cách, phòng biến chứng",
+    draft: true,
+    summary: "Tăng huyết áp thường không có triệu chứng nhưng âm thầm gây tổn thương tim, não và thận. Đo huyết áp định kỳ, giảm muối và giữ lối sống lành mạnh là cách phòng ngừa hiệu quả, kể cả với người trẻ.",
+    sections: [
+      {h: "Nhận biết", warn: false, items: [
+        "Huyết áp đo tại phòng khám từ 140/90 mmHg trở lên được xác định là tăng huyết áp. Khi tự đo tại nhà, ngưỡng là từ 135/85 mmHg.",
+        "Phần lớn người bệnh không có triệu chứng trong thời gian dài. Một số ít có thể nhức đầu, khó thở hoặc chảy máu mũi.",
+        "Người trẻ dễ chủ quan và bỏ qua khám định kỳ, vì vậy cần đo huyết áp thường xuyên.",
+        "Biến chứng thường gặp là đột quỵ, suy tim, suy thận. Khoảng 71% bệnh nhân đột quỵ có tiền sử tăng huyết áp."
+      ]},
+      {h: "Phòng ngừa", warn: false, items: [
+        "Dùng dưới 5 g muối mỗi ngày (khoảng một thìa cà phê gạt). 5 g muối tương đương khoảng 8 g bột canh, 10 g bột nêm, 25 g nước mắm hoặc 35 g xì dầu.",
+        "Hạn chế thực phẩm chế biến sẵn, đồ muối chua, thức ăn nhanh. Ăn nhiều rau xanh và trái cây.",
+        "Giữ cân nặng hợp lý (BMI 18,5 đến 22,9), vòng bụng dưới 90 cm ở nam và dưới 80 cm ở nữ.",
+        "Tập thể dục đều đặn, ngủ đủ giấc, hạn chế thức khuya, giảm căng thẳng, hạn chế rượu bia và bỏ thuốc lá.",
+        "Thận trọng với thuốc kháng viêm giảm đau, corticosteroid và thuốc cảm vì có thể làm huyết áp tăng. Hỏi bác sĩ hoặc dược sĩ trước khi dùng."
+      ]},
+      {h: "Theo dõi và điều trị", warn: false, items: [
+        "Tăng huyết áp là bệnh mạn tính, cần theo dõi đều và điều trị lâu dài.",
+        "Đo huyết áp vào cùng một thời điểm mỗi ngày, ghi lại kết quả và mang theo khi tái khám.",
+        "Mục tiêu huyết áp thường là dưới 140/90 mmHg, người nguy cơ cao có thể cần thấp hơn. Mục tiêu cụ thể do bác sĩ quyết định.",
+        "Dùng thuốc theo chỉ định của bác sĩ, không tự ý ngừng hoặc đổi thuốc."
+      ]},
+      {h: "Khi nào cần đi khám", warn: true, items: ["[Hội đồng điền: dấu hiệu cần cấp cứu và thời điểm cần đi khám]"]}
+    ],
+    sources: [
+      {t: "Bộ Y tế, Hướng dẫn chẩn đoán và điều trị tăng huyết áp, Quyết định 3192/QĐ-BYT (31/08/2010)", u: "https://kcb.vn/upload/2005611/20210723//huong_dan_chan_doan_dieu_tri_tha.pdf"},
+      {t: "Bộ Y tế, Quyết định 5904/QĐ-BYT (20/12/2019) về hướng dẫn quản lý bệnh không lây nhiễm tại trạm y tế xã", u: "https://luatvietnam.vn/y-te/quyet-dinh-5904-qd-byt-bo-y-te-179976-d1.html"},
+      {t: "Viện Tim mạch Việt Nam, Bệnh viện Bạch Mai: Vì sao huyết áp cao là “sát thủ thầm lặng” (Tuổi Trẻ)", u: "https://tuoitre.vn/vi-sao-huyet-ap-cao-chinh-la-sat-thu-tham-lang-cua-he-tim-mach-100260805175637493.htm"},
+      {t: "Viện Tim mạch Việt Nam, Bệnh viện Bạch Mai: Cách đo huyết áp tại nhà (Vietbao)", u: "https://vietbao.vn/cach-do-huyet-ap-tai-nha-giup-phat-hien-som-bat-thuong-601734.html"},
+      {t: "Trung tâm Đột quỵ, Bệnh viện Bạch Mai: Khoảng 71% bệnh nhân đột quỵ có tăng huyết áp (Thanh Niên)", u: "https://thanhnien.vn/71-benh-nhan-dot-quy-co-tang-huyet-ap-18526110907473119.htm"},
+      {t: "Trung tâm Đột quỵ, Bệnh viện Bạch Mai: Đột quỵ khi tập thể dục (VnExpress)", u: "https://vnexpress.net/dot-quy-khi-tap-the-duc-4204025.html"},
+      {t: "BS Bùi Thị Yến Nhi, Bệnh viện Đại học Y Dược TP.HCM: Mẹo nhỏ kiểm soát huyết áp (VnExpress)", u: "https://vnexpress.net/meo-nho-kiem-soat-huyet-ap-4712395.html"},
+      {t: "Quy đổi 5 g muối ra gia vị thường dùng (Báo Đại biểu Nhân dân)", u: "https://daibieunhandan.vn/thay-doi-loi-song-la-chia-khoa-vang-giup-du-phong-dieu-tri-benh-tang-huyet-ap-hieu-qua-10361435.html"},
+      {t: "Bệnh viện Đa khoa Tâm Anh: Phác đồ điều trị tăng huyết áp", u: "https://tamanhhospital.vn/?p=251414"},
+      {t: "Bệnh viện Đa khoa Tâm Anh: Cao huyết áp, nguyên nhân và yếu tố nguy cơ", u: "https://tamanhhospital.vn/cao-huyet-ap/"},
+      {t: "Bác sĩ chỉ ra dấu hiệu tăng huyết áp cấp tính (VnExpress)", u: "https://vnexpress.net/bac-si-chi-ra-dau-hieu-tang-huyet-cap-tinh-5066946.html"}
+    ],
+    video: "", poster: ""
+  },
+  "dai-thao-duong": {
+    title: "Đái tháo đường",
+    short: "Dấu hiệu sớm, sàng lọc, lối sống",
+    draft: true,
+    summary: "Đái tháo đường thường âm thầm: khoảng 60% người mắc chưa được chẩn đoán. Sàng lọc sớm và giữ lối sống lành mạnh giúp phòng bệnh hoặc kiểm soát tốt.",
+    sections: [
+      {h: "Nhận biết", warn: false, items: [
+        "Dấu hiệu gồm khát nước nhiều, tiểu nhiều, sụt cân không rõ nguyên nhân, mệt mỏi, nhìn mờ, vết thương lâu lành. Tuy vậy bệnh thường diễn tiến âm thầm, không có triệu chứng rõ rệt.",
+        "Hơn một nửa người trưởng thành chưa bao giờ làm xét nghiệm đường huyết.",
+        "Đái tháo đường típ 2 liên quan đến tiền sử gia đình, thừa cân, béo phì và ít vận động."
+      ]},
+      {h: "Phòng ngừa và theo dõi", warn: false, items: [
+        "Vận động đều đặn giúp hạn chế béo phì, một yếu tố hàng đầu dẫn đến đái tháo đường típ 2.",
+        "Ngủ đủ 7 đến 8 giờ mỗi đêm và cân bằng giữa công việc với nghỉ ngơi.",
+        "Hiện chưa có cách chữa khỏi hoàn toàn, chỉ có thể kiểm soát bệnh và phòng biến chứng, nên phát hiện sớm rất quan trọng."
+      ]},
+      {h: "Khi nào cần đi khám", warn: true, items: ["Khi có khát nhiều, tiểu nhiều, sụt cân không rõ nguyên nhân hoặc mệt lả: kiểm tra đường huyết tại cơ sở y tế.", "[Hội đồng điền: đối tượng cần sàng lọc và ngưỡng đường huyết]"]}
+    ],
+    sources: [
+      {t: "Bệnh viện Nội tiết Trung ương: Chủ động phòng ngừa, kiểm soát hiệu quả đái tháo đường", u: "https://baomoi.com/chu-dong-phong-ngua-kiem-soat-hieu-qua-benh-dai-thao-duong-c56509215.epi"},
+      {t: "Bệnh viện Nội tiết Trung ương: Chung tay phòng, chống đái tháo đường", u: "https://baomoi.com/chung-tay-phong-chong-benh-dai-thao-duong-va-cac-roi-loan-do-thieu-hut-i-ot-c56512477.epi"},
+      {t: "ThS.BS Lương Tuấn Thành (Bệnh viện Nội tiết Trung ương): 4 điều cần điều chỉnh để phòng bệnh (Báo Sức khỏe và Đời sống)", u: "https://giadinh.suckhoedoisong.vn/phong-benh-dai-thao-duong-4-dieu-can-dieu-chinh-de-kiem-soat-duong-huyet-hieu-qua-172260516074323999.htm"},
+      {t: "Bệnh viện Nhi Trung ương: Dấu hiệu cảnh báo đái tháo đường (24h)", u: "https://www.24h.com.vn/suc-khoe/4-dau-hieu-canh-bao-dai-thao-duong-o-tre-em-cha-me-tuyet-doi-khong-nen-bo-qua-c62a1811827.html"}
+    ],
+    video: "", poster: ""
+  },
+  "benh-dich-lay-nhiem": {
+    title: "Bệnh dịch lây nhiễm",
+    short: "Đường lây, cách phòng, khi nghi ngờ mắc bệnh",
+    draft: true,
+    summary: "Các bệnh lây qua đường hô hấp như cúm mùa có thể lây nhanh trong môi trường tập thể. Vài thói quen đơn giản giúp bảo vệ bản thân và đồng đội.",
+    sections: [
+      {h: "Nhận biết", warn: false, items: [
+        "Cúm mùa lưu hành quanh năm, lây chủ yếu qua đường hô hấp. Phần lớn nhẹ, nhưng một số nhóm nguy cơ cao có thể bị biến chứng nặng.",
+        "Người có sốt, ho, đau họng, sổ mũi nên hạn chế tiếp xúc với người khác, nghỉ ngơi, theo dõi sức khỏe và đeo khẩu trang."
+      ]},
+      {h: "Cách phòng tránh", warn: false, items: [
+        "Đeo khẩu trang đúng cách khi đến cơ sở y tế, trên phương tiện công cộng, nơi đông người hoặc không gian kín, kém thông khí.",
+        "Rửa tay thường xuyên bằng xà phòng và nước sạch.",
+        "Tiêm vắc xin phòng bệnh khi có chỉ định. Ăn đủ chất, rèn luyện thân thể.",
+        "Không tự ý dùng thuốc khi chưa có chỉ định."
+      ]},
+      {h: "Khi nào cần báo y tế", warn: true, items: ["Đến cơ sở y tế ngay khi có dấu hiệu nặng như khó thở, đau ngực kéo dài, rối loạn ý thức.", "Chủ động phối hợp với cơ quan y tế khi thuộc diện theo dõi dịch tễ."]}
+    ],
+    sources: [
+      {t: "Cục Phòng bệnh, Bộ Y tế: Khuyến cáo phòng bệnh hô hấp (công văn đăng trên cổng thông tin Hà Tĩnh)", u: "https://camhung.hatinh.gov.vn/camhung/Others/0368da3d-d01d-4314-8fff-28c4465f8a20/CongvanthongtinbaochiCOVID19.signed.pdf"},
+      {t: "Bộ Y tế khuyến cáo 8 biện pháp phòng bệnh cúm mùa", u: "https://baomoi.com/bo-y-te-khuyen-cao-8-bien-phap-phong-benh-cum-mua-c56319543.epi"},
+      {t: "Cục Phòng bệnh khuyến cáo phòng bệnh nhiễm trùng do não mô cầu (Cổng Chính phủ)", u: "https://media.chinhphu.vn/khuyen-cao-nguoi-dan-chu-dong-phong-ngua-benh-nhiem-trung-do-nao-mo-cau-102261019161310476.htm"},
+      {t: "Trung tâm Kiểm soát bệnh tật Huế: Khuyến cáo phòng chống bệnh thường gặp", u: "https://cdc.hue.gov.vn/Root/OldData/H57.18.28/UploadFiles/TinTuc/2025/10/31/544.pdf"}
+    ],
+    video: "", poster: ""
+  },
+  "dot-quy": {
+    title: "Đột quỵ: nhận biết và hành động nhanh",
+    short: "Quy tắc FAST, gọi 115, không để lỡ thời gian vàng",
+    draft: true,
+    summary: "Đột quỵ là cuộc chạy đua từng phút. Nhận ra dấu hiệu sớm và gọi 115 ngay quyết định khả năng hồi phục, kể cả ở người trẻ.",
+    sections: [
+      {h: "Nhận biết nhanh (FAST)", warn: false, items: [
+        "Mặt: méo, lệch khi cười. Tay chân: yếu hoặc liệt một bên. Lời nói: nói khó, nói ngọng hoặc không hiểu lời người khác. Thời gian: gọi 115 ngay.",
+        "Quy tắc BE-FAST thêm hai dấu hiệu: mất thăng bằng đột ngột và thay đổi thị lực.",
+        "Dấu hiệu thoáng qua như mất thị lực đột ngột, yếu tay chân vài phút rồi hết vẫn là cảnh báo, không được bỏ qua."
+      ]},
+      {h: "Cần làm ngay", warn: false, items: [
+        "Gọi 115 và nói rõ nghi ngờ đột quỵ não để xe cấp cứu chọn bệnh viện phù hợp.",
+        "Không cho người bệnh ăn uống hay uống thuốc, không để người bệnh tự đi xe đến bệnh viện.",
+        "Không cạo gió, chích máu đầu ngón tay hay trì hoãn đến bệnh viện."
+      ]},
+      {h: "Phòng ngừa", warn: false, items: [
+        "Kiểm soát huyết áp, đường huyết, mỡ máu và khám sức khỏe định kỳ.",
+        "Khoảng 71% bệnh nhân đột quỵ có tiền sử tăng huyết áp. Theo Hội Tim mạch Việt Nam, cứ 4 người 25 đến 49 tuổi có 1 người tăng huyết áp."
+      ]},
+      {h: "Khi nào cần gọi 115", warn: true, items: ["Khi có bất kỳ dấu hiệu nào ở trên, kể cả không rõ ràng: gọi 115 ngay, không chờ xem có tự khỏi không."]}
+    ],
+    sources: [
+      {t: "GS Mai Duy Tôn (Bệnh viện Bạch Mai): Cách nhận diện đột quỵ (Viettimes)", u: "https://viettimes.vn/chuyen-gia-hang-dau-chi-cach-nhan-dien-dot-quy-post197247.html"},
+      {t: "Ngày Thế giới phòng chống đột quỵ: quy tắc FAST (Báo Văn hóa)", u: "https://baovanhoa.vn/doi-song/fast-4-yeu-to-phong-chong-dot-quy-can-ghi-nho-280233.html"},
+      {t: "Bác sĩ Bạch Mai khuyến cáo xử trí khi nghi đột quỵ (VietNamNet)", u: "https://vietnamnet.vn/bac-si-bv-bach-mai-khuyen-cao-ve-benh-dot-quy-co-ty-le-tu-vong-cao-2253531.html"},
+      {t: "Đột quỵ não: Đừng để lỡ thời gian vàng cấp cứu (Báo Phú Thọ)", u: "https://baophutho.vn/dot-quy-nao-dung-de-lo-thoi-gian-vang-cap-cuu-263617.htm"},
+      {t: "Đột quỵ khó ngờ ở người trẻ (VnExpress)", u: "https://vnexpress.net/dot-quy-kho-ngo-o-nguoi-tre-4203404.html"},
+      {t: "Khoảng 71% bệnh nhân đột quỵ có tăng huyết áp (Thanh Niên)", u: "https://thanhnien.vn/71-benh-nhan-dot-quy-co-tang-huyet-ap-18526110907473119.htm"}
+    ],
+    video: "", poster: ""
+  },
+  "an-uong-lanh-manh": {
+    title: "Ăn uống lành mạnh: bớt muối, thêm rau",
+    short: "Giảm muối, tăng rau quả, đọc nhãn thực phẩm",
+    draft: true,
+    summary: "Ăn mặn và thiếu rau quả là hai thói quen phổ biến nhưng sửa được, góp phần phòng tăng huyết áp, đột quỵ và tim mạch.",
+    sections: [
+      {h: "Thực trạng", warn: false, items: [
+        "Người trưởng thành Việt Nam ăn trung bình khoảng 8,1 g muối mỗi ngày, cao hơn mức khuyến nghị dưới 5 g.",
+        "Một bát phở có thể chứa gần 4,5 g muối, chủ yếu ở nước dùng.",
+        "Theo nghiên cứu của Viện Dinh dưỡng năm 2025 trên người 20 đến 45 tuổi, hơn 60% ăn thiếu rau quả và gần 27% thường xuyên bỏ bữa sáng."
+      ]},
+      {h: "Nên làm", warn: false, items: [
+        "Giảm muối, nước mắm, nước tương, bột nêm và gia vị mặn; hạn chế thực phẩm chế biến sẵn; đọc nhãn dinh dưỡng trước khi mua.",
+        "Ăn đa dạng rau quả: người trưởng thành cần khoảng 300 g rau quả mỗi ngày.",
+        "Giảm muối không có nghĩa là bỏ hẳn muối, chỉ cần kiểm soát lượng dùng khi chế biến."
+      ]},
+      {h: "Lưu ý", warn: true, items: ["Muối giảm natri có kali không phù hợp với mọi người. Hỏi bác sĩ trước khi dùng, nhất là khi có bệnh thận hoặc đang dùng thuốc."]}
+    ],
+    sources: [
+      {t: "GS.TS Lê Danh Tuyên (Viện Dinh dưỡng): Một bát phở đủ lượng muối cả ngày (VietNamNet)", u: "https://vietnamnet.vn/giao-su-dinh-duong-tiet-lo-an-mot-bat-pho-du-luong-muoi-ca-ngay-2570278.html"},
+      {t: "Viện Dinh dưỡng: Đọc nhãn dinh dưỡng, lựa chọn thực phẩm phù hợp", u: "https://baomoi.com/doc-nhan-dinh-duong-lua-chon-thuc-pham-phu-hop-c56308355.epi"},
+      {t: "Viện Dinh dưỡng: Khuyến cáo mức rau quả tiêu thụ hằng ngày (Báo Đầu tư)", u: "https://baodautu.vn/khuyen-cao-muc-rau-qua-tieu-thu-hang-ngay-d220884.html"},
+      {t: "Viện Dinh dưỡng: Hơn 60% người trưởng thành ăn thiếu rau quả (Báo Đại biểu Nhân dân)", u: "https://daibieunhandan.vn/vien-dinh-duong-ptag.html"}
+    ],
+    video: "", poster: ""
+  },
+  "van-dong-the-luc": {
+    title: "Vận động thể lực mỗi ngày",
+    short: "150 đến 300 phút mỗi tuần, bắt đầu từ việc nhỏ",
+    draft: true,
+    summary: "Vận động đều đặn giúp tim mạch, cân nặng, tinh thần và giấc ngủ. Mức khuyến nghị đạt được bằng 30 phút mỗi ngày.",
+    sections: [
+      {h: "Thực trạng", warn: false, items: ["Gần 1/4 người trưởng thành Việt Nam thiếu hoạt động thể lực. Điều tra quốc gia năm 2015 cho thấy nhóm 18 đến 29 tuổi thiếu vận động nhiều nhất."]},
+      {h: "Nên làm", warn: false, items: [
+        "Người 18 đến 59 tuổi: hoạt động hiếu khí cường độ vừa 150 đến 300 phút mỗi tuần (30 đến 60 phút mỗi ngày), hoặc cường độ mạnh 75 đến 150 phút mỗi tuần, ít nhất 5 ngày mỗi tuần.",
+        "Hạn chế ngồi yên lâu, thay bằng bất kỳ hoạt động thể chất nào.",
+        "Hoạt động thể lực còn giúp giảm lo âu, trầm cảm và cải thiện chất lượng giấc ngủ."
+      ]},
+      {h: "Lưu ý an toàn", warn: true, items: ["[Hội đồng điền: lưu ý khi tập, người có bệnh nền, khởi động, bù nước khi huấn luyện cường độ cao]"]}
+    ],
+    sources: [
+      {t: "Bộ Y tế khuyến nghị người trưởng thành vận động 30 đến 60 phút mỗi ngày (VOV)", u: "https://vov.vn/suc-khoe/bo-y-te-khuyen-nghi-nguoi-truong-thanh-nen-van-dong-30-60-phut-moi-ngay-post1321054.vov"},
+      {t: "WHO khuyến nghị thời gian tập thể dục cho từng lứa tuổi (Thanh Niên)", u: "https://thanhnien.vn/who-khuyen-nghi-thoi-gian-tap-the-duc-chuan-cho-tung-lua-tuoi-185261019080405271.htm"},
+      {t: "Tạp chí Y học cộng đồng: Hoạt động thể lực ở người trưởng thành Việt Nam", u: "https://tapchiyhcd.vn/index.php/yhcd/article/download/3021/2577/2895"}
+    ],
+    video: "", poster: ""
+  },
+  "giac-ngu": {
+    title: "Giấc ngủ và thức khuya",
+    short: "Ngủ đủ 7 đến 9 giờ, giữ giờ giấc đều",
+    draft: true,
+    summary: "Ngủ đủ và đều giờ bảo vệ tim mạch, tâm trạng và sự tỉnh táo khi làm việc. Thức khuya thành thói quen mỗi ngày là yếu tố nguy cơ cần sửa.",
+    sections: [
+      {h: "Nhận biết", warn: false, items: [
+        "Người trưởng thành nên ngủ trung bình 7 đến 9 giờ mỗi đêm.",
+        "Thức khuya và thiếu ngủ kéo dài làm tăng nhịp tim, huyết áp, tăng nguy cơ nhồi máu cơ tim và đột quỵ. Thỉnh thoảng thức khuya không gây hại ngay, nhưng thức khuya mỗi ngày là thói quen có hại.",
+        "Ngủ không đủ giấc góp phần gây kháng insulin, tăng cân và rối loạn mỡ máu."
+      ]},
+      {h: "Nên làm", warn: false, items: [
+        "Đi ngủ và thức dậy vào cùng một giờ mỗi ngày.",
+        "Dành 20 đến 30 phút thư giãn trước khi ngủ, giảm độ sáng và tránh màn hình điện thoại.",
+        "Tránh cà phê, rượu bia và không ăn quá no trước giờ ngủ.",
+        "Ngủ trưa ngắn khoảng 20 phút là lý tưởng."
+      ]},
+      {h: "Khi nào cần đi khám", warn: true, items: [
+        "Mất ngủ kéo dài, buồn ngủ ban ngày ảnh hưởng công việc: đến cơ sở y tế để tìm nguyên nhân. Không tự ý dùng thuốc ngủ vì có nguy cơ lệ thuộc.",
+        "[Hội đồng điền: hướng dẫn giữ giấc ngủ khi trực đêm và làm việc theo ca]"
+      ]}
+    ],
+    sources: [
+      {t: "Hiệp hội Tim mạch Hoa Kỳ: Cách có giấc ngủ ngon (bản tiếng Việt)", u: "https://www.heart.org/-/media/Healthy-Living-Files/LE8-Fact-Sheets/LE8_How_to_Get_Healthy_Sleep_Vietnamese.pdf?sc_lang=en"},
+      {t: "Thức khuya hại tim thế nào (VnExpress)", u: "https://vnexpress.net/thuc-khuya-hai-tim-the-nao-5002790.html"},
+      {t: "4 lầm tưởng về giấc ngủ (VnExpress)", u: "https://vnexpress.net/4-lam-tuong-ve-giac-ngu-4922424.html"},
+      {t: "Khi nào stress cần được đánh giá sức khỏe tâm thần (Nhà thuốc Long Châu)", u: "https://nhathuoclongchau.com.vn/bai-viet/khi-nao-stress-can-duoc-danh-gia-suc-khoe-tam-than.html"}
+    ],
+    video: "", poster: ""
+  },
+  "suc-khoe-tinh-than": {
+    title: "Căng thẳng và sức khỏe tinh thần",
+    short: "Nhận biết kiệt sức, biết khi nào cần tìm giúp đỡ",
+    draft: true,
+    summary: "Áp lực công việc kéo dài có thể dẫn đến kiệt sức. Nhận ra sớm và tìm hỗ trợ đúng lúc không phải là yếu đuối mà là một phần của chăm sóc sức khỏe.",
+    sections: [
+      {h: "Nhận biết", warn: false, items: [
+        "Kiệt sức thường biểu hiện bằng cạn năng lượng, khó tập trung, dễ cáu gắt, giảm hiệu suất và cảm giác quá tải.",
+        "Trầm cảm là một dạng rối loạn tâm thần, có thể xuất hiện cả khi không có áp lực rõ ràng."
+      ]},
+      {h: "Nên làm", warn: false, items: [
+        "Duy trì giấc ngủ, vận động đều, hạn chế rượu bia và cho bản thân nghỉ ngơi thật sự.",
+        "Phân bổ hợp lý thời gian làm việc và nghỉ ngơi. Làm việc liên tục lâu không đồng nghĩa với hiệu quả cao.",
+        "Ăn uống cân bằng và tập luyện thường xuyên giúp cải thiện tâm trạng."
+      ]},
+      {h: "Khi nào cần gặp bác sĩ", warn: true, items: [
+        "Mất ngủ kéo dài, buồn bã dai dẳng, mất hứng thú với việc từng thích, khó tập trung, dễ cáu gắt hoặc có ý nghĩ làm hại bản thân: nên gặp bác sĩ chuyên khoa tâm thần hoặc nhà trị liệu tâm lý.",
+        "[Hội đồng điền: đầu mối hỗ trợ tâm lý trong đơn vị và số điện thoại liên hệ khi khẩn cấp]"
+      ]}
+    ],
+    sources: [
+      {t: "Kiệt sức khác trầm cảm như thế nào (VnExpress)", u: "https://vnexpress.net/kiet-suc-khac-tram-cam-nhu-the-nao-5119036.html"},
+      {t: "Trầm cảm ở người thành công (VnExpress)", u: "https://vnexpress.net/tram-cam-o-nguoi-thanh-cong-4988158.html"},
+      {t: "Cách giảm stress, phục hồi năng lượng (VnExpress)", u: "https://vnexpress.net/cach-giam-stress-phuc-hoi-nang-luong-trong-ky-nghi-le-5114560.html"},
+      {t: "Người trẻ đi làm và sức khỏe tâm thần (Tuổi Trẻ)", u: "https://tuoitre.vn/nguoi-tre-di-lam-hay-phai-chua-lanh-suc-khoe-tam-than-co-on-20260414223533293.htm"}
+    ],
+    video: "", poster: ""
+  },
+  "ruou-bia-thuoc-la": {
+    title: "Rượu bia và thuốc lá",
+    short: "Không có mức rượu bia an toàn, thuốc lá điện tử bị cấm kinh doanh",
+    draft: true,
+    summary: "Rượu bia và thuốc lá là nguyên nhân của nhiều bệnh không lây nhiễm và tai nạn, và là thói quen có thể thay đổi được.",
+    sections: [
+      {h: "Nhận biết", warn: false, items: [
+        "Cục Y tế dự phòng (Bộ Y tế) khuyến cáo không có mức uống rượu bia nào là an toàn.",
+        "Rượu bia là nguyên nhân của hơn 230 loại bệnh tật và thương tích, gồm ung thư, tim mạch, xơ gan và tai nạn giao thông."
+      ]},
+      {h: "Nên làm", warn: false, items: [
+        "Không uống rượu bia khi lái xe, vận hành máy móc, đang dùng thuốc có phản ứng với cồn hoặc có bệnh mà rượu bia làm nặng thêm.",
+        "Hạn chế rượu bia và bỏ thuốc lá cũng là biện pháp phòng tăng huyết áp và tim mạch.",
+        "Việt Nam đã cấm kinh doanh thuốc lá điện tử và thuốc lá nung nóng (Luật Đầu tư thông qua ngày 11/12/2025)."
+      ]},
+      {h: "Khi nào cần hỗ trợ", warn: true, items: ["[Hội đồng điền: tác hại của thuốc lá, cách cai thuốc và đầu mối tư vấn cai thuốc, cai rượu]"]}
+    ],
+    sources: [
+      {t: "Bộ Y tế: Uống rượu bia không có ngưỡng nào là an toàn (VnEconomy)", u: "https://vneconomy.vn/bo-y-te-uong-ruou-bia-khong-co-nguong-nao-la-an-toan.htm"},
+      {t: "Bộ Y tế: Cẩm nang truyền thông phòng, chống tác hại của rượu, bia (Sở Ngoại vụ Đồng Nai đăng lại)", u: "https://ngoaivu.dongnai.gov.vn/vi/news/hoc-tap-va-lam-theo-tam-guong-ho-chi-minh/so-ngoai-vu-thanh-pho-dong-nai-tuyen-truyen-phong-chong-tac-hai-cua-ruou-bia-vi-suc-khoe-ban-than-gia-dinh-va-cong-dong-445.html?download=1&id=0"},
+      {t: "Bộ Y tế: Báo cáo tổng kết 13 năm thi hành Luật Phòng, chống tác hại của thuốc lá", u: "https://gatewayduthaoonline.quochoi.vn/uploadFiles/host/local/2026/9/8/18/07556ccb1c17417ca3a640e517c93029.pdf"},
+      {t: "Bác sĩ chỉ ra dấu hiệu và cách kiểm soát huyết áp (VnExpress)", u: "https://vnexpress.net/bac-si-chi-ra-dau-hieu-tang-huyet-cap-tinh-5066946.html"}
+    ],
+    video: "", poster: ""
+  }
+};
+/* Muốn thêm chủ đề mới: sao chép một khối ở trên, đổi tên khóa (chỉ dùng chữ không dấu, số và dấu gạch ngang). */
+
+var IC = {
+ "hoi-sinh-tim-phoi": '<path class="r" d="M48 76C22 58 16 38 29 29c9-6 17-1 19 6 2-7 10-12 19-6 13 9 7 29-19 47z"/><path class="w" d="M27 48h13l5-9 7 18 5-9h10"/>',
+ "tang-huyet-ap": '<path class="k" d="M20 62a30 30 0 1 1 56 0"/><path class="r" d="M46 60l16-22 4 3z"/><circle class="t" cx="48" cy="62" r="6"/>',
+ "dai-thao-duong": '<path class="r" d="M48 14C40 28 26 42 26 58a22 22 0 0 0 44 0C70 42 56 28 48 14z"/><path class="w" d="M38 60a10 10 0 0 0 10 10"/>',
+ "benh-dich-lay-nhiem": '<circle class="t" cx="48" cy="48" r="16"/><path class="k" d="M48 20v10M48 66v10M20 48h10M66 48h10M28 28l7 7M61 61l7 7M68 28l-7 7M35 61l-7 7"/><circle fill="#fff" cx="43" cy="44" r="3"/><circle fill="#fff" cx="53" cy="52" r="3"/>',
+ "dot-quy": '<circle class="k" cx="48" cy="48" r="28"/><path class="r" d="M48 48V20a28 28 0 0 1 24 14z"/><path class="k" d="M48 48V30M48 48l12 8"/>',
+ "an-uong-lanh-manh": '<path class="r" d="M48 34C36 26 22 34 24 52c2 16 12 28 24 22 12 6 22-6 24-22 2-18-12-26-24-18z"/><path class="t" d="M48 34c0-10 6-16 14-18-1 9-5 15-14 18z"/>',
+ "van-dong-the-luc": '<circle class="r" cx="58" cy="22" r="7"/><path class="k" d="M54 32l-8 16 14 8-4 18M46 48l-14 6M60 56l12-4M50 36l12 8"/>',
+ "giac-ngu": '<path class="t" d="M62 18a30 30 0 1 0 18 52 24 24 0 0 1-18-52z"/><path class="r" d="M70 30l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>',
+ "suc-khoe-tinh-than": '<circle class="t" cx="48" cy="48" r="28"/><circle fill="#fff" cx="38" cy="42" r="3.5"/><circle fill="#fff" cx="58" cy="42" r="3.5"/><path class="w" d="M36 56c6 8 18 8 24 0"/>',
+ "ruou-bia-thuoc-la": '<path class="t" d="M34 22h28v16a14 14 0 0 1-28 0z"/><path class="k" d="M48 52v18M38 70h20"/><path class="x" d="M24 78L72 20"/>'
+};
+function ic(k){return '<svg class="ico" viewBox="0 0 96 96" role="img" aria-label="Hình minh họa"><rect class="bg" width="96" height="96" rx="18"/>' + (IC[k] || '') + '</svg>';}
+var app = document.getElementById("app");
+var hero = document.getElementById("hero");
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+function home(){
+  hero.style.display = "";
+  var rows = Object.keys(TOPICS).map(function(k){
+    var t = TOPICS[k];
+    return '<li><a href="#' + k + '">' + ic(k) + '<div class="tx"><strong>' + esc(t.title) + '</strong><span>' + esc(t.short) + '</span></div></a></li>';
+  }).join("");
+  app.innerHTML = '<h2>Chọn chủ đề</h2><p class="lead">Mỗi chủ đề có bài viết ngắn, video hướng dẫn và áp phích để tải về.</p><ul class="topics">' + rows + '</ul>' +
+    '<p class="note">Quét mã QR đặt tại bệnh xá để vào thẳng chủ đề tương ứng.</p>';
+}
+
+function topic(k){
+  var t = TOPICS[k];
+  hero.style.display = "none";
+  var secs = t.sections.map(function(s){
+    return '<div class="sec' + (s.warn ? ' warn' : '') + '"><h3>' + esc(s.h) + '</h3><ul>' +
+      s.items.map(function(i){return '<li' + (i.charAt(0) === '[' ? ' class="todo"' : '') + '>' + esc(i) + '</li>';}).join("") + '</ul></div>';
+  }).join("");
+  var acts = "";
+  var srcHtml = t.sources ? '<div class="note"><strong>Nguồn tham khảo</strong><ol>' + t.sources.map(function(s){return '<li><a href="' + esc(s.u) + '" target="_blank" rel="noopener">' + esc(s.t) + '</a></li>';}).join("") + '</ol></div>' : "";
+  if (t.video) acts += '<a class="btn" href="' + esc(t.video) + '" target="_blank" rel="noopener">Xem video hướng dẫn</a>';
+  if (t.poster) acts += '<a class="btn alt" href="' + esc(t.poster) + '" target="_blank" rel="noopener">Tải áp phích (PDF)</a>';
+  if (!acts) acts = '<p class="todo">Video và áp phích: [sẽ bổ sung]</p>';
+  app.innerHTML = '<a class="crumb" href="#">← Tất cả chủ đề</a><article><div class="banner">' + ic(k) + '</div><h1>' + esc(t.title) + '</h1><p class="sum">' + esc(t.summary) + '</p>' + (t.draft ? '<p class="todo">Bản nháp, đang chờ hội đồng duyệt.</p>' : '') + secs + '<div style="margin-top:22px">' + acts + '</div>' + srcHtml + '</article>';
+  document.title = t.title + " | Phòng Y tế K02";
+}
+
+function route(){
+  var k = location.hash.replace("#", "");
+  document.title = "Phòng Y tế K02";
+  if (k && TOPICS[k]) topic(k); else home();
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>
